@@ -16,6 +16,8 @@ function Scheduler() {
       }}
     >
       <div className="relative bg-sky-50 rounded-xl shadow-lg p-8 w-full max-w-3xl border border-sky-300">
+
+        <a href="/dashboard" className="text-blue-500 hover:underline"> ← Regresar a Dashboard </a>
         
         {/* Title */}
         <h1 className="text-2xl font-bold text-center text-sky-800 mb-2">
