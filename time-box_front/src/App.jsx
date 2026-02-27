@@ -1,6 +1,7 @@
 
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 import Login from './pages/Login'
+import Scheduler from './pages/Scheduler'
 
 
 function App() {
@@ -8,6 +9,7 @@ function App() {
       <BrowserRouter>
       <Routes>
         <Route path="/" element={<Login />}/>
+        <Route path="/scheduler" element={<Scheduler/>}/>
         <Route path="*" element={<Navigate to="/" />}/>
       </Routes>
     </BrowserRouter>
